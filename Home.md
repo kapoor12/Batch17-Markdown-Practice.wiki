@@ -1,4 +1,4 @@
-# Markdown Syntax classroom practice
+![Lord Ganesh Photo](https://github.com/kapoor12/Batch17-Markdown-Practice/blob/main/download.jpg)# Markdown Syntax classroom practice
 
 
 In this section, we are going to learn following:
