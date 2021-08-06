@@ -8,7 +8,6 @@ In this section, we are going to learn following:
 
 ## Create a table
 
-
 | Enrolment Id | Student Name | Marks | Grade |
 ---|---|---|---
 | 1 | Parnita | 75 | A |
